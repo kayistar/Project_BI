@@ -1,0 +1,8 @@
+segment,total_customers,churned_90d,churn_rate_pct,churned_revenue
+At Risk,52,0,0.0,0
+Champions,63,0,0.0,0
+Hibernating,133,14,10.5,4854200
+Lost,38,16,42.1,3437100
+Loyal,67,0,0.0,0
+Potential Loyalist,94,0,0.0,0
+TOTAL,447,30,6.7,8291300
