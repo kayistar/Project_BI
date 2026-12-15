@@ -297,6 +297,103 @@ A wajib menghasilkan file dengan **nama kolom persis** berikut.
 | 10. Proyeksi keuangan & roadmap | C |
 | 11. Penutup | C |
 
+### Asumsi kasar TAM/SAM/SOM untuk slide 5
+
+Angka berikut adalah **skenario akademik awal**, bukan ukuran pasar terkini yang sudah tervalidasi. Gunakan satu akun/langganan per kantor pusat bisnis, bukan per outlet.
+
+**Basis dan asumsi**
+
+| Input | Nilai | Status |
+|---|---:|---|
+| Unit kantor pusat kategori perdagangan | 6.564 | Proksi BPS Sensus Ekonomi 2016; kategori ini juga mencakup perdagangan besar dan reparasi kendaraan |
+| Harga langganan acuan | Rp499.000/akun/bulan atau Rp5.988.000/tahun | Hipotesis harga paket Starter pada bagian model bisnis, bukan harga yang sudah diuji |
+| Proporsi yang lolos penyaring ICP untuk SAM | 25% (rentang uji 10–30%) | Asumsi; BPS tidak mengukur kepemilikan membership atau kemampuan ekspor POS |
+
+**Hasil skenario dasar**
+
+| Ukuran | Perhitungan | Estimasi |
+|---|---|---:|
+| TAM proxy | 6.564 akun × Rp5.988.000/tahun | **Rp39,31 miliar/tahun** |
+| SAM dasar | 6.564 × 25% = 1.641 akun; 1.641 × Rp5.988.000/tahun | **Rp9,83 miliar/tahun** |
+| SOM ilustratif | 6 pelanggan berbayar × Rp5.988.000/tahun | **Rp35,93 juta ARR** |
+
+**Rentang SAM:** jika hanya 10–30% proksi lolos penyaring, perkiraan SAM menjadi sekitar **656–1.969 akun** atau **Rp3,93–11,79 miliar/tahun**. Persentase ini asumsi untuk menunjukkan sensitivitas, bukan hasil survei.
+
+**Contoh funnel untuk SOM 12 minggu**
+
+`2 anggota outreach × 10 prospek terkurasi/orang/minggu × 12 minggu = 240 prospek`
+
+Dengan asumsi 20% menjadi pertemuan, 25% pertemuan masuk pilot, dan 50% pilot menjadi pelanggan berbayar: **240 → 48 pertemuan → 12 pilot → 6 pelanggan berbayar**. Batasi hasil akhir sesuai kapasitas onboarding tim; konversi di atas harus diganti dengan hasil outreach dan pilot yang sebenarnya.
+
+**Validasi dan batasan**
+
+- BPS mencatat 6.564 kantor pusat dan 95.609 unit cabang kategori perdagangan dalam Sensus Ekonomi 2016. Ini hanya proksi historis; tidak memastikan bisnis memiliki 5–50 outlet atau cocok dengan target NAYAKA. Sumber: [Publikasi Sensus Ekonomi 2016 BPS](https://www.bps.go.id/id/publication/2017/12/25/008bb7f7864aa622874dcf73/hasil-pendaftaran-usaha-perusahaan-sensus-ekonomi-2016-indonesia.html).
+- Harga Rp499.000/bulan adalah asumsi. Harga majoo yang dipublikasikan adalah pembanding POS **per outlet**, sehingga tidak setara langsung dengan harga per akun NAYAKA. Sumber: [Harga majoo](https://majoo.id/harga).
+- Direktori BPS mencatat 17.443 pasar rakyat aktif pada 2024. Angka ini dapat membantu memilih wilayah riset, tetapi menghitung lokasi pasar—bukan jumlah bisnis ritel atau calon pelanggan NAYAKA. Sumber: [Direktori Pasar Rakyat 2024 BPS](https://www.bps.go.id/id/publication/2024/12/13/a9a2edfd49d8f7df0dffb84e/direktori-pasar-rakyat-2024-buku-ii-jawa.html).
+- Validasi SAM melalui wawancara/survei bisnis multi-cabang: cek jumlah outlet, membership, konsolidasi data transaksi, dan kemampuan ekspor. Jangan menyebut skenario ini sebagai angka pasar resmi atau hasil survei.
+
+### Model bisnis dan harga untuk slide 6
+
+**Model pendapatan yang diusulkan**
+
+- **Pendapatan utama:** langganan SaaS bulanan per perusahaan, dengan batas jumlah outlet per paket. Bisnis membayar untuk analitik retensi lintas outlet, bukan untuk mengganti POS yang sudah dipakai.
+- **Pendapatan tambahan:** biaya satu kali untuk onboarding data atau integrasi khusus yang memerlukan pemetaan/pekerjaan teknis. Biaya ini dapat digratiskan atau dikurangi untuk pilot awal.
+- **Ekspansi selanjutnya:** konektor POS tambahan atau modul aktivasi kampanye dapat menjadi add-on setelah kebutuhan pelanggan terbukti. Jangan memasukkan biaya per pesan WhatsApp sebagai pendapatan awal sebelum fitur dan biaya penyedia pesan dipastikan.
+- **Pilot:** uji coba terbimbing 30 hari dengan data anonim dan batas outlet/data yang disepakati; minta izin eksplisit sebelum data bisnis digunakan. Ini usulan untuk prototipe, bukan ketentuan kompetitor.
+
+**Tangga harga indikatif NAYAKA**
+
+| Paket | Batas outlet | Harga hipotesis | Fokus fitur |
+|---|---:|---:|---|
+| Starter | Hingga 5 | **Rp499.000/bulan** | Impor CSV, dashboard terpadu, RFM/CLV, daftar pelanggan berisiko, dan rekomendasi retensi dasar |
+| Growth | Hingga 20 | **Rp999.000/bulan** | Semua fitur Starter, perbandingan lintas outlet, segmentasi/cohort, impor terjadwal, dan ekspor daftar kampanye |
+| Scale | Hingga 50 | **Rp1.999.000/bulan** | Semua fitur Growth, beberapa sumber data, laporan khusus, kontrol akses, dan dukungan onboarding prioritas |
+| Enterprise | Lebih dari 50 atau integrasi khusus | **Konsultasi harga** | Ruang lingkup integrasi, volume, dan dukungan disepakati setelah asesmen |
+
+Harga di tabel adalah **hipotesis untuk pitch deck**, bukan tarif final atau hasil uji willingness-to-pay. Acuan Starter Rp499.000/bulan menyelaraskan contoh TAM/SAM/SOM di atas. Harga tahunan dan diskon belum ditetapkan.
+
+**Pembanding harga resmi yang diperiksa 15 Desember 2026**
+
+| Produk | Harga yang dipublikasikan | Unit/batas penting | Implikasi untuk NAYAKA |
+|---|---|---|---|
+| majoo | Starter Rp249.000, Advance Rp499.000, Prime Rp999.000 per bulan | Per outlet; mencakup POS, CRM, laporan/analisis; Prime+ konsultasi harga | NAYAKA harus menjelaskan nilai analitik retensi tambahan, bukan menjual “laporan bisnis” generik. Harga POS bukan pembanding langsung per akun. |
+| Moka | Rp299.000 per bulan | Per outlet; halaman resmi menyebut penghematan hingga 30% untuk langganan tahunan | Menguatkan praktik harga POS per outlet, tetapi NAYAKA dapat membundel beberapa outlet per akun karena analisis dilakukan di level pusat. |
+| Qasir | Pro Rp699.000 dan Pro Plus Rp1.199.000 per 12 bulan | Harga tidak termasuk pajak; outlet tambahan dapat dikenai biaya; halaman resmi menyebut harga terakhir ditinjau 11 Oktober 2026 | Titik pembanding POS berbiaya rendah; tidak setara dengan SaaS analitik lintas outlet. |
+| Mekari Qontak | Broadcast mulai Rp750.000/bulan; paket Sales/Service/Qontak 360 melalui konsultasi | Platform CRM/customer engagement; halaman resmi juga mencantumkan CDP dan Loyalty Management | NAYAKA perlu dibedakan sebagai analitik perilaku pelanggan dari data POS, bukan CRM, pengiriman kampanye, atau loyalty program. |
+
+Sumber: [harga majoo](https://majoo.id/harga), [situs resmi Moka](https://www.mokapos.com/), [harga Qasir](https://www.qasir.id/en/pricing), dan [harga Mekari Qontak](https://qontak.com/harga/). Harga dapat berubah, dipengaruhi promo/pajak, dan memakai unit tagihan berbeda; cek ulang sebelum presentasi.
+
+**Alasan memilih harga per perusahaan dengan batas outlet:** pembeli utama NAYAKA adalah pemilik/tim pusat yang perlu melihat retensi lintas cabang. Harga per akun menghindari tagihan yang melonjak hanya karena jumlah pelanggan/member bertambah; jenjang outlet tetap mengaitkan harga dengan skala penggunaan. Uji tiga harga paket melalui wawancara atau pilot sebelum menyebutnya harga tervalidasi.
+
+### Proyeksi keuangan 12 bulan dan roadmap untuk slide 10
+
+Angka berikut adalah **skenario ilustratif**, bukan hasil penjualan atau biaya aktual. Tujuannya menunjukkan cara NAYAKA dapat menguji kelayakan pendapatan dan kapan biaya operasional bulanan berpotensi tertutup.
+
+**Asumsi perhitungan**
+
+- Semua pelanggan memakai paket Starter seharga **Rp499.000/akun/bulan**.
+- Jumlah pelanggan pada tabel adalah target pelanggan berbayar **di akhir bulan ke-12**. Pelanggan diasumsikan masuk bertahap, dengan rata-rata **6 bulan berlangganan pada tahun pertama**.
+- Biaya operasional tetap diasumsikan **Rp3.500.000/bulan** untuk hosting/data, pemasaran, dukungan, dan administrasi. Ini angka placeholder yang harus diganti dengan estimasi tim; belum mencakup gaji tim, biaya pengembangan awal, pajak, atau biaya variabel per pelanggan.
+- Titik impas bulanan dihitung sederhana sebagai biaya operasional bulanan ÷ harga langganan per akun, dibulatkan ke atas. Perhitungan belum memasukkan biaya variabel.
+
+| Skenario | Pelanggan berbayar akhir tahun | Harga paket | Pendapatan langganan tahun pertama* | MRR akhir tahun | Titik impas bulanan |
+|---|---:|---:|---:|---:|---:|
+| Konservatif | 3 | Starter Rp499.000/bulan | Rp8,98 juta | Rp1,50 juta | 8 pelanggan aktif |
+| Dasar | 6 | Starter Rp499.000/bulan | Rp17,96 juta | Rp2,99 juta | 8 pelanggan aktif |
+| Optimistis | 12 | Starter Rp499.000/bulan | Rp35,93 juta | Rp5,99 juta | 8 pelanggan aktif |
+
+\*Pendapatan tahun pertama = pelanggan akhir tahun × Rp499.000 × rata-rata 6 bulan berlangganan. MRR adalah pendapatan bulanan berulang pada akhir tahun; ARR run-rate = MRR akhir tahun × 12, masing-masing sekitar **Rp17,96 juta, Rp35,93 juta, dan Rp71,86 juta**. Dengan asumsi biaya di atas, titik impas bulanan memerlukan `ceil(Rp3.500.000 ÷ Rp499.000) = 8` pelanggan aktif. Ini bukan berarti biaya awal atau total biaya tahun pertama sudah tertutup. Semua angka adalah asumsi yang perlu diuji dan diperbarui.
+
+**Roadmap produk dan validasi**
+
+| Periode | Fokus | Hasil yang ditargetkan |
+|---|---|---|
+| Bulan 1–3 | MVP: impor CSV, dashboard dasar, analitik RFM/CLV, dan perlindungan data | Prototype bisa diuji dengan data contoh dan calon pengguna |
+| Bulan 4–6 | Pilot terbimbing, validasi kualitas impor dan kegunaan rekomendasi retensi | Masukan pengguna terdokumentasi; onboarding dan rekomendasi diperbaiki |
+| Bulan 7–12 | Validasi komersial; tambah impor terjadwal/perbandingan outlet bila dibutuhkan | Uji konversi dan retensi pelanggan; skenario dasar menargetkan 6 akun berbayar |
+
+Target enam pelanggan berbayar selaras dengan contoh SOM di atas, tetapi funnel outreach 12 minggu hanya realistis dihitung setelah MVP siap. Jadwal dan target harus diselaraskan dengan kapasitas tim dan hasil pilot.
+
 ### Pitching (±12 menit, 3 pembicara)
 
 | Waktu | Siapa | Isi |
